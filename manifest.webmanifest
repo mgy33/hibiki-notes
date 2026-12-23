@@ -1,0 +1,18 @@
+{
+  "name": "ひびきの記録",
+  "short_name": "ひびきの記録",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f8f7f8",
+  "icons": [
+    {
+      "src": "cat-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
